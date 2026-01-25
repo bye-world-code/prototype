@@ -13,14 +13,17 @@ $flash = get_flash();
 </head>
 <body>
     <header class="site-header">
-        <div class="container">
-            <h1><?= e(APP_NAME) ?></h1>
-            <nav>
-                <a href="dashboard.php">Dashboard</a>
-                <a href="search.php">Search Donors</a>
+        <div class="container header-content">
+            <div class="brand">
+                <span class="brand-mark">🩸</span>
+                <h1><?= e(APP_NAME) ?></h1>
+            </div>
+            <nav class="site-nav">
+                <a class="nav-link" href="dashboard.php">Dashboard</a>
+                <a class="nav-link" href="search.php">Search Donors</a>
                 <?php if ($user && ($user['role'] ?? '') === 'admin'): ?>
-                    <a href="admin_add.php">Add Donor</a>
-                    <a href="admin_view.php">Manage Donors</a>
+                    <a class="nav-link" href="admin_add.php">Add Donor</a>
+                    <a class="nav-link" href="admin_view.php">Manage Donors</a>
                 <?php endif; ?>
                 <?php if ($user): ?>
                     <a href="logout.php" class="btn-link">Logout</a>

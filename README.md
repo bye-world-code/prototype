@@ -7,6 +7,7 @@ A PHP + MySQL web app for managing blood donors. It includes donor registration,
    ```sql
    source database.sql;
    ```
+   This loads sample admin + donor accounts for testing.
 2. Update database credentials in `config.php` if needed.
 3. Start the PHP server from the repository root:
    ```bash
@@ -44,4 +45,9 @@ A PHP + MySQL web app for managing blood donors. It includes donor registration,
 3. View the project at `https://github.com/<your-username>/<your-repo>`.
 
 ## Admin Access
-Create an admin user by running a SQL insert similar to the example in `database.sql` (generate a password hash with PHP's `password_hash`).
+Use the seeded accounts below (loaded when you import `database.sql`):
+
+| Role  | Email                    | Password   |
+|-------|--------------------------|------------|
+| Admin | admin@bloodonclick.test  | Admin123!  |
+| Donor | donor@bloodonclick.test  | Donor123!  |
